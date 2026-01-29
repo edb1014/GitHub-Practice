@@ -20,6 +20,8 @@ import edu.sru.thangiah.example3.repository.UserRepository;
 
 //test commit
 
+//test to push to eri_branch
+
 @Controller
 public class UserController {
 	//set up a UserRepositoty variable
