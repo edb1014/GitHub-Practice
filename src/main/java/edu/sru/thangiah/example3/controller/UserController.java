@@ -18,6 +18,8 @@ import edu.sru.thangiah.example3.repository.UserRepository;
  * class is used to handling GET and POST HTTP requests. The requests are mapped to methods in the UserController.
  */
 
+//test commit
+
 @Controller
 public class UserController {
 	//set up a UserRepositoty variable
